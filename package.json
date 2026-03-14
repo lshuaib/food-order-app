@@ -1,0 +1,10 @@
+{
+  "name": "food-ordering-system",
+  "version": "1.0.0",
+  "description": "点餐系统 - 前后端完整应用",
+  "scripts": {
+    "dev:server": "node --watch server/app.js",
+    "dev:client": "cd client && npm run dev",
+    "dev": "start cmd /c \"npm run dev:server\" && timeout /t 2 && npm run dev:client"
+  }
+}
